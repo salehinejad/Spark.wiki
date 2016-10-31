@@ -2,6 +2,11 @@ Welcome to the Spark wiki!
 #Installation
 
 #Resilient Distributed Datasets (RDDs)
+There are two ways to create RDDs: 
+
+1) parallelizing an existing collection in your driver program.
+
+2) referencing a dataset in an external storage system, such as a shared filesystem, HDFS, HBase, or any data source offering a Hadoop InputFormat.
 
 #Configuration
 
