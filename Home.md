@@ -19,7 +19,7 @@ map(func): Return a new distributed dataset formed by passing each element of th
 ## Action
 count()
 
-reduce(func): Aggregate the elements of the dataset using a function func
+reduce(func): Aggregate the elements of the dataset using a function func; _takes two returns one_
 
 saveAsTextFile('path'): to save (dump) the RDD file to a path. It automatically dumps in separate files, but we can converge all into one using the repartition(n) command where n is number of partitions:
 res.repartition(1).saveAsTextFile('MyPath')
